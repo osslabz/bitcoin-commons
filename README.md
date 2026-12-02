@@ -17,7 +17,7 @@ Current release:
 <dependency>
     <groupId>net.osslabz</groupId>
     <artifactId>bitcoin-commons</artifactId>
-    <version>0.3.0</version>
+    <version>0.4.1</version>
 </dependency>
 ```
 
