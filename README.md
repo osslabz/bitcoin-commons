@@ -6,10 +6,10 @@ Bitcoin Commons
 [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/bitcoin-commons/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/bitcoin-commons/README.md)
 [![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/bitcoin-commons?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/bitcoin-commons)
 
-This package decouples my bitcoin related libraries from the underlying implementation (currently [bitcoinj](https://bitcoinj.org/)), although it
-seems unlikely this will ever change ;-)
+Bitcoin address and network helpers that decouple libraries from the underlying [bitcoinj](https://bitcoinj.org/)
+implementation.
 
-There probably won't be any benefit for anybody to use this directly, it's pulled transitively when required.
+It is meant to be pulled in transitively, for example by [electrum-client](https://github.com/osslabz/electrum-client).
 
 Current release:
 
