@@ -1,5 +1,5 @@
-Bitcoin Commons
-===============
+# Bitcoin Commons
+
 [![License](https://img.shields.io/github/license/osslabz/bitcoin-commons)](LICENSE)
 [![Build](https://img.shields.io/github/actions/workflow/status/osslabz/bitcoin-commons/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/bitcoin-commons/actions/workflows/build-on-push.yml)
 [![Release](https://img.shields.io/github/actions/workflow/status/osslabz/bitcoin-commons/release.yml?branch=dev&label=release&logo=semanticrelease)](https://github.com/osslabz/bitcoin-commons/actions/workflows/release.yml)
@@ -11,7 +11,9 @@ implementation.
 
 It is meant to be pulled in transitively, for example by [electrum-client](https://github.com/osslabz/electrum-client).
 
-Current release:
+## Installation
+
+Requires Java 17 or later.
 
 ```xml
 <dependency>
@@ -21,8 +23,7 @@ Current release:
 </dependency>
 ```
 
-Snapshots
----------
+### Snapshots
 
 Every push to `dev` publishes the next version as a `-SNAPSHOT` to Central's snapshot repository. Maven doesn't
 search that repository by default, so a build that wants a snapshot declares it:
