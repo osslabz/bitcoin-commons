@@ -11,9 +11,6 @@ seems unlikely this will ever change ;-)
 
 There probably won't be any benefit for anybody to use this directly, it's pulled transitively when required.
 
-0.3.0 is the highest version on Maven Central and was published in March 2025; 0.2.17 is newer by date but sorts lower, which is why GitHub
-flags that one as the latest release. Nine releases since June 2023, one test with one assertion, and electrum-client is the only user here.
-
 Current release:
 
 ```xml
